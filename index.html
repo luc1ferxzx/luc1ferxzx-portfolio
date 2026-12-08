@@ -1,771 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KALIX // Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        /* Smooth scrolling behavior */
-        html {
-            scroll-behavior: smooth;
-            min-height: 100%;
-        }
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
-        body {
-            font-family: 'Inter', sans-serif;
-            min-height: 100%;
-            background-color: #000000;
-            background-image:
-                radial-gradient(circle at 20% 10%, rgba(56,189,248,0.10), transparent 15%),
-                radial-gradient(circle at 85% 20%, rgba(236,72,153,0.08), transparent 12%),
-                radial-gradient(circle at 50% 80%, rgba(59,130,246,0.06), transparent 18%),
-                linear-gradient(180deg, #020207 0%, #05060c 40%, #020205 100%);
-            background-attachment: fixed;
-            background-size: cover;
-            color: #f8fafc;
-        }
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 0;
-            background-image:
-                linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px),
-                radial-gradient(circle at 25% 25%, rgba(255,255,255,0.05), transparent 16%),
-                radial-gradient(circle at 75% 35%, rgba(96,165,250,0.05), transparent 14%);
-            background-size: 100% 40px, 40px 100%, 100% 100%, 100% 100%;
-            opacity: 0.55;
-        }
-        body > div:first-child {
-            position: relative;
-            z-index: 10;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KALIX // Portfolio</title>
+<link rel="stylesheet" href="styles.css">
 </head>
-<body class="text-white min-h-screen flex flex-col bg-black">
+<body>
+<header class="topbar">
+  <a class="brand" href="#" data-home>KALIX</a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#certs">Certs</a>
+    <a href="#code">Code</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <div class="w-full max-w-7xl mx-auto px-6 md:px-12 py-8 flex flex-col justify-between relative overflow-x-hidden">
-        
-        <header class="w-full mb-16 relative">
-            
-            <div class="relative w-full z-10">
-                <h1 class="text-[14vw] md:text-[12vw] font-black tracking-tighter leading-none uppercase select-none relative z-10 mix-blend-difference">
-                    KALIX
-                </h1>
-
-                <div class="absolute right-0 top-[10%] w-[10vw] h-[80%] z-0 pointer-events-none opacity-80 overflow-hidden">
-                    <img src="profile/prof.png" alt="Profile Asset" class="w-full h-full object-cover object-center filter contrast-125 mix-blend-screen">
-                    
-                    </div>
-            </div>
-
-            <div class="flex flex-wrap justify-between items-center border-b border-zinc-800 pb-6 pt-2 text-[10px] md:text-xs tracking-widest uppercase text-zinc-400 font-medium gap-4 relative z-10 bg-black/50 backdrop-blur-sm">
-                <div>
-                    <span class="text-zinc-600">NAME //</span> 
-                    <span class="text-zinc-200 font-bold ml-1">KYLE PERALTA</span>
-                </div>
-                <div>
-                    <span class="text-zinc-600">ROLE //</span> 
-                    <span class="text-zinc-300 ml-1">CREATIVE TECHNOLOGIST | UI/UX • CYBERSECURITY • AI</span>
-                </div>
-                <div>
-                    <span class="text-zinc-600">LOC //</span> 
-                    <span class="text-zinc-300 ml-1">YATI, LILOAN, CEBU, PH</span>
-                </div>
-            </div>
-            
-            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mt-6 gap-4 relative z-10">
-                <div class="flex items-center gap-2">
-                    <span class="h-2.5 w-2.5 rounded-full bg-white block animate-pulse"></span>
-                    <span class="font-bold tracking-widest text-xs uppercase">PORTFOLIO</span>
-                </div>
-                
-                <nav class="flex gap-6 text-xs tracking-widest uppercase font-semibold text-zinc-400">
-                    <a href="#projects" class="hover:text-white transition-colors">Work</a>
-                    <a href="#about" class="hover:text-white transition-colors">About</a>
-                    <a href="#certifications" class="hover:text-white transition-colors">Certifications</a>
-                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
-                </nav>
-            </div>
-        </header>
-
-        <main class="flex-grow relative z-10">
-            
-            <section id="projects" class="mb-24 scroll-mt-24">
-                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-4">
-                    <h2 class="text-xs uppercase tracking-widest text-zinc-500 font-bold">// Portfolio Categories</h2>
-                    <div class="flex flex-wrap gap-4 text-xs uppercase tracking-widest text-zinc-400">
-                        <a href="#photoEditing" class="hover:text-white transition-colors">Photo Editing</a>
-                        <a href="#threeDEditing" class="hover:text-white transition-colors">3D Editing</a>
-                        <a href="#tshirtDesigns" class="hover:text-white transition-colors">T-Shirt</a>
-                        <a href="#videoEditing" class="hover:text-white transition-colors">Video Editing</a>
-                    </div>
-                </div>
-
-                <section id="photoEditing" class="mb-16">
-                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
-                        <h3 class="text-xs uppercase tracking-widest text-zinc-500 font-bold">// Photo Editing</h3>
-                        <button data-toggle-target="photoEditing" class="project-toggle-btn rounded-full border border-zinc-700 px-4 py-2 text-[10px] uppercase tracking-widest text-zinc-300 transition hover:border-zinc-500 hover:text-white">See more</button>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting1.png" alt="Photo editing 1" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 1</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting2.png" alt="Photo editing 2" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 2</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting3.png" alt="Photo editing 3" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 3</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting4.png" alt="Photo editing 4" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 4</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                    </div>
-                    <div id="photoEditingMore" class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12 hidden">
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting5.png" alt="Photo editing 5" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 5</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting6.png" alt="Photo editing 6" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 6</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting7.png" alt="Photo editing 7" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 7</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting8.png" alt="Photo editing 8" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 8</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/logo2.png" alt="Photo editing 8" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Logo 1</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/logo1.png" alt="Photo editing 8" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Logo 2</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/photoediting9.png" alt="Photo editing 9" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Photo Edit 9</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Adobe Photoshop</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section id="threeDEditing" class="mb-16">
-                    <div class="mb-6">
-                        <h3 class="text-xs uppercase tracking-widest text-zinc-500 font-bold">// 3D Editing</h3>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/3d1.mp4" type="video/mp4">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">3D Edit 1</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">3D Motion</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/3d2.mp4" type="video/mp4">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">3D Edit 2</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">3D Motion</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section id="tshirtDesigns" class="mb-16">
-                    <div class="mb-6">
-                        <h3 class="text-xs uppercase tracking-widest text-zinc-500 font-bold">// T-Shirt Designs</h3>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/tshirtdes1.png" alt="T-shirt design 1" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">T-Shirt Design 1</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Brand Apparel</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/tshirtdes2.png" alt="T-shirt design 2" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">T-Shirt Design 2</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Brand Apparel</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/tshirtdes3.png" alt="T-shirt design 3" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">T-Shirt Design 3</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Brand Apparel</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <img src="projects/tshirtdes4.png" alt="T-shirt design 4" class="max-w-full max-h-[40rem] object-contain bg-black">
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">T-Shirt Design 4</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Brand Apparel</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section id="videoEditing" class="mb-16">
-                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
-                        <h3 class="text-xs uppercase tracking-widest text-zinc-500 font-bold">// Video Editing</h3>
-                        <button data-toggle-target="videoEditing" class="project-toggle-btn rounded-full border border-zinc-700 px-4 py-2 text-[10px] uppercase tracking-widest text-zinc-300 transition hover:border-zinc-500 hover:text-white">See more</button>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/videoedit1.mp4" type="video/mp4">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Video Edit 1</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Video Editing</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/videoedit2.mp4" type="video/mp4">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Video Edit 2</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Video Editing</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/videoedit3.mp4" type="video/mp4">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Video Edit 3</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Video Editing</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/videoedit4.mp4" type="video/mp4">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Video Edit 4</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Video Editing</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                    </div>
-                    <div id="videoEditingMore" class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12 hidden">
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/videoedit5.mp4" type="video/mp4">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Video Edit 5</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Video Editing</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/videoedit6.mov" type="video/quicktime">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Video Edit 6</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Video Editing</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div class="group">
-                            <div class="project-card relative bg-[#050505] border border-zinc-900 rounded-lg overflow-hidden transition-all duration-300 group-hover:border-zinc-700 cursor-pointer flex items-center justify-center px-6 py-6">
-                                <video class="max-w-full max-h-[40rem] object-contain bg-black" controls muted playsinline preload="metadata">
-                                    <source src="projects/videoedit7.mp4" type="video/mp4">
-                                    Your browser does not support HTML video.
-                                </video>
-                            </div>
-                            <div class="mt-4 flex justify-between items-start">
-                                <div>
-                                    <h3 class="font-bold text-base tracking-tight text-zinc-100 transition-colors">Video Edit 7</h3>
-                                    <p class="text-xs text-zinc-500 mt-1">Video Editing</p>
-                                </div>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </section>
-            </section>
-
-            <section id="about" class="grid grid-cols-1 lg:grid-cols-12 gap-12 py-16 border-t border-zinc-900 scroll-mt-24">
-                
-                <div class="lg:col-span-5 space-y-6">
-                    <h2 class="text-xs uppercase tracking-widest text-zinc-500 font-bold">// About</h2>
-                    
-                    <p class="text-zinc-100 text-lg md:text-xl font-bold tracking-tight leading-snug">
-                        3rd Year BSIT student at the University of Cebu, building at the intersection of robust development, cybersecurity, and visual media.
-                    </p>
-                    
-                    <p class="text-zinc-400 text-sm leading-relaxed">
-                        A multi-disciplinary builder seasoned by fast-paced hackathons and defense scenarios. I compress complex back-end architectures, intelligence tracking, and asset manipulation into clean, unified digital products.
-                    </p>
-                </div>
-                
-                <div class="lg:col-span-5 space-y-6">
-                    <h2 class="text-xs uppercase tracking-widest text-zinc-500 font-bold">// Capabilities & Core Stack</h2>
-                    
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 text-[11px] font-mono tracking-wider uppercase">
-                        
-                        <div>
-                            <span class="text-zinc-600 block mb-2 font-bold">// CYBERSECURITY (HACK4GOV)</span>
-                            <ul class="space-y-1 text-zinc-300">
-                                <li>Web App Security</li>
-                                <li>Digital Forensics / OSINT</li>
-                                <li>Crypto & Reverse Eng.</li>
-                                <li>Linux Kernel Systems</li>
-                            </ul>
-                        </div>
-
-                        <div>
-                            <span class="text-zinc-600 block mb-2 font-bold">// ENGINEERING & AI</span>
-                            <ul class="space-y-1 text-zinc-300">
-                                <li>PHP / JS / TypeScript</li>
-                                <li>Geospatial Data Systems</li>
-                                <li>Prompt Eng. & AI Logic</li>
-                                <li>Rapid Prototyping</li>
-                            </ul>
-                        </div>
-
-                        <div>
-                            <span class="text-zinc-600 block mb-2 font-bold">// INTERFACE & DESIGN</span>
-                            <ul class="space-y-1 text-zinc-300">
-                                <li>UI/UX Design / Wireframing</li>
-                                <li>Figma Workspace</li>
-                                <li>Graphic Design</li>
-                                <li>Image Composition / Art</li>
-                            </ul>
-                        </div>
-
-                        <div>
-                            <span class="text-zinc-600 block mb-2 font-bold">// MOTION & MEDIA</span>
-                            <ul class="space-y-1 text-zinc-300">
-                                <li>After Effects / Motion</li>
-                                <li>Premiere Pro / Video Edit</li>
-                                <li>Photoshop Digital Assets</li>
-                                <li>Visual Storytelling</li>
-                            </ul>
-                        </div>
-
-                    </div>
-                </div>
-
-                <div id="contact" class="lg:col-span-2 space-y-4 scroll-mt-24">
-                    <h2 class="text-xs uppercase tracking-widest text-zinc-500 font-bold">// Connect</h2>
-                    <ul class="space-y-3 text-xs tracking-widest uppercase font-semibold">
-                        <li><a href="mailto:kyleperaltahax@gmail.com" class="text-zinc-400 hover:text-white transition-colors block">Email ↗</a></li>
-                        <li><a href="https://github.com/luc1ferxzx" class="text-zinc-400 hover:text-white transition-colors block">GitHub ↗</a></li>
-                        <li><a href="https://www.linkedin.com/in/kyle-peralta-415036324/" class="text-zinc-400 hover:text-white transition-colors block">LinkedIn ↗</a></li>
-                    </ul>
-                </div>
-
-            </section>
-
-            <section id="certifications" class="mb-24 scroll-mt-24 border-t border-zinc-900 pt-16">
-                <div class="max-w-7xl mx-auto px-6 md:px-12">
-                    <div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
-                        <div>
-                            <p class="text-xs uppercase tracking-widest text-zinc-500">// Certifications & Achievements</p>
-                            <h2 class="text-3xl md:text-4xl font-black text-white">Credentials that back my projects.</h2>
-                        </div>
-                        <p class="max-w-2xl text-zinc-400">A curated list of recent certifications, awards, and recognitions that support the quality of my design, security, and development work.</p>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <figure class="overflow-hidden rounded-[1.75rem] border border-zinc-800 bg-zinc-950/90 shadow-[0_20px_60px_rgba(0,0,0,0.35)]">
-                            <img src="certs%20and%20achievements/Hack4Gov%202025.jpg" alt="Hack4Gov 2025 certificate" class="h-72 w-full object-cover" />
-                            <figcaption class="p-6">
-                                <p class="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-3">Certification</p>
-                                <h3 class="text-xl font-semibold text-white">Hack4Gov 2025</h3>
-                                <p class="mt-4 text-zinc-400 text-sm">Cybersecurity credential showing participation in the national Hack4Gov competition.</p>
-                            </figcaption>
-                        </figure>
-                        <figure class="overflow-hidden rounded-[1.75rem] border border-zinc-800 bg-zinc-950/90 shadow-[0_20px_60px_rgba(0,0,0,0.35)]">
-                            <img src="certs%20and%20achievements/Hackathon%20UCLM.jpg" alt="Hackathon UCLM achievement" class="h-72 w-full object-cover" />
-                            <figcaption class="p-6">
-                                <p class="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-3">Achievement</p>
-                                <h3 class="text-xl font-semibold text-white">Hackathon 12th ICT CONGRESS</h3>
-                                <p class="mt-4 text-zinc-400 text-sm">Awarded for delivering an innovative hackathon solution under tight timelines.</p>
-                            </figcaption>
-                        </figure>
-                        <figure class="overflow-hidden rounded-[1.75rem] border border-zinc-800 bg-zinc-950/90 shadow-[0_20px_60px_rgba(0,0,0,0.35)]">
-                            <img src="certs%20and%20achievements/Sinulog%20PropTech%20Hackathon.jpg" alt="Sinulog PropTech Hackathon achievement" class="h-72 w-full object-cover" />
-                            <figcaption class="p-6">
-                                <p class="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-3">Achievement</p>
-                                <h3 class="text-xl font-semibold text-white">Sinulog PropTech Hackathon</h3>
-                                <p class="mt-4 text-zinc-400 text-sm">Recognized for a strong design and technical concept at the PropTech event.</p>
-                            </figcaption>
-                        </figure>
-                        <figure class="overflow-hidden rounded-[1.75rem] border border-zinc-800 bg-zinc-950/90 shadow-[0_20px_60px_rgba(0,0,0,0.35)]">
-                            <img src="certs%20and%20achievements/7th%20placer.jpg" alt="7th placer award" class="h-72 w-full object-cover" />
-                            <figcaption class="p-6">
-                                <p class="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-3">Achievement</p>
-                                <h3 class="text-xl font-semibold text-white">7th Placer</h3>
-                                <p class="mt-4 text-zinc-400 text-sm">Placed 7th in a competitive Hack4Gov or technical challenge event.</p>
-                            </figcaption>
-                        </figure>
-                        <figure class="overflow-hidden rounded-[1.75rem] border border-zinc-800 bg-zinc-950/90 shadow-[0_20px_60px_rgba(0,0,0,0.35)]">
-                            <img src="certs%20and%20achievements/Team%20Finalist.jpg" alt="Team Finalist award" class="h-72 w-full object-cover" />
-                            <figcaption class="p-6">
-                                <p class="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-3">Achievement</p>
-                                <h3 class="text-xl font-semibold text-white">Team Finalist</h3>
-                                <p class="mt-4 text-zinc-400 text-sm">Recognized as a finalist with the team in proptech sinulog hackathon.</p>
-                            </figcaption>
-                        </figure>
-                        <figure class="overflow-hidden rounded-[1.75rem] border border-zinc-800 bg-zinc-950/90 shadow-[0_20px_60px_rgba(0,0,0,0.35)]">
-                            <img src="certs%20and%20achievements/UCLM%20Hackathon%202nd%20Placer.jpg" alt="UCLM Hackathon 2nd Placer award" class="h-72 w-full object-cover" />
-                            <figcaption class="p-6">
-                                <p class="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-3">Achievement</p>
-                                <h3 class="text-xl font-semibold text-white">UCLM Hackathon 2nd Placer</h3>
-                                <p class="mt-4 text-zinc-400 text-sm">Achieved 2nd place at the UCLM Hackathon competition with an innovative solution.</p>
-                            </figcaption>
-                        </figure>
-                        <figure class="overflow-hidden rounded-[1.75rem] border border-zinc-800 bg-zinc-950/90 shadow-[0_20px_60px_rgba(0,0,0,0.35)]">
-                            <img src="certs%20and%20achievements/UCLM%20Hackathon%20Best%20in%20UI%20n%20Ux.jpg" alt="UCLM Hackathon Best in UI/UX award" class="h-72 w-full object-cover" />
-                            <figcaption class="p-6">
-                                <p class="text-xs uppercase tracking-[0.35em] text-zinc-500 mb-3">Achievement</p>
-                                <h3 class="text-xl font-semibold text-white">Best in UI/UX</h3>
-                                <p class="mt-4 text-zinc-400 text-sm">Recognized for exceptional user interface and experience design at UCLM Hackathon.</p>
-                            </figcaption>
-                        </figure>
-                </div>
-            </section>
-
-            <section id="githubProfile" class="mb-16 border-t border-zinc-900 pt-16 scroll-mt-24">
-                <div class="max-w-7xl mx-auto px-6 md:px-12">
-                    <div class="rounded-[1.5rem] border border-zinc-800 bg-zinc-950/95 p-8 shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
-                        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-                            <div class="space-y-4">
-                                <p class="text-xs uppercase tracking-widest text-zinc-500">// Website Projects</p>
-                                <h2 class="text-3xl md:text-4xl font-black text-white">Visit my GitHub profile</h2>
-                                <p class="max-w-2xl text-zinc-400 leading-relaxed">
-                                    Discover the website builds and frontend projects behind my portfolio. Browse responsive sites, web experiments, and code repositories on GitHub.
-                                </p>
-                            </div>
-                            <a href="https://github.com/luc1ferxzx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full border border-zinc-700 bg-white/5 px-6 py-3 text-xs uppercase tracking-widest text-white transition hover:border-zinc-500 hover:bg-white/10">
-                                View GitHub Profile
-                            </a>
-                        </div>
-                        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-zinc-400">
-                            <div class="rounded-2xl border border-zinc-800 bg-black/40 p-4">
-                                <p class="font-semibold text-white">Website Repos</p>
-                                <p class="mt-2">HTML, CSS, JavaScript, Tailwind, and portfolio sites.</p>
-                            </div>
-                            <div class="rounded-2xl border border-zinc-800 bg-black/40 p-4">
-                                <p class="font-semibold text-white">Live Demos</p>
-                                <p class="mt-2">Responsive web projects, interactive UI, and landing pages.</p>
-                            </div>
-                            <div class="rounded-2xl border border-zinc-800 bg-black/40 p-4">
-                                <p class="font-semibold text-white">Open Source</p>
-                                <p class="mt-2">Code samples, website utilities, and frontend experiments.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-        </main>
-
-        <footer class="w-full text-center py-8 text-[10px] text-zinc-700 font-mono border-t border-zinc-950 mt-12">
-            &copy; 2026 KALIX. All rights reserved. Built with Tailwind CSS.
-        </footer>
-
+<main id="world">
+  <section class="hero" aria-labelledby="heroName">
+    <div class="info-row">
+      <p class="roles"><span>Full-Stack Developer</span><i>/</i><span>AI Builder</span><i>/</i><span>Power Platform</span></p>
+      <p class="contacts"><a href="mailto:kyleperaltahax@gmail.com">kyleperaltahax@gmail.com</a><span>Yati, Liloan, Cebu, PH</span><span>2026</span></p>
     </div>
 
-    <div id="mediaPreviewOverlay" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/70 p-4">
-        <div id="previewWindow" class="relative max-w-[90vw] max-h-[85vh] overflow-hidden rounded-[2rem] border border-zinc-700 bg-zinc-950 shadow-2xl">
-            <button id="previewClose" class="absolute right-4 top-4 z-20 rounded-full bg-black/70 px-3 py-1 text-sm text-white transition hover:bg-black">Close</button>
-            <img id="previewImage" class="hidden max-w-full max-h-full object-contain bg-black" alt="Preview image">
-            <video id="previewVideo" class="hidden max-w-full max-h-full object-contain bg-black" controls playsinline preload="metadata"></video>
-        </div>
+    <div class="name-wrap">
+      <svg class="orbits" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+        <ellipse cx="500" cy="200" rx="470" ry="170"/>
+        <ellipse class="red" cx="520" cy="215" rx="440" ry="150"/>
+      </svg>
+      <pre class="ascii a1" aria-hidden="true"></pre>
+      <pre class="ascii a2" aria-hidden="true"></pre>
+      <h1 id="heroName" class="name" aria-label="Kyle Peralta">
+        <span class="word" data-text="KYLE" aria-hidden="true">KYLE</span>
+        <span class="me" aria-hidden="true">
+          <span class="bubble">Now building @ 365 Easy</span>
+          <svg id="avatar" viewBox="0 0 12 18" shape-rendering="crispEdges"></svg>
+        </span>
+        <span class="word" data-text="PERALTA" aria-hidden="true">PERALTA</span>
+      </h1>
     </div>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const videos = document.querySelectorAll('#projects video');
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    const video = entry.target;
-                    if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
-                        video.play().catch(() => {});
-                    } else {
-                        if (!video.paused) {
-                            video.pause();
-                        }
-                    }
-                });
-            }, { threshold: [0.5] });
+    <div class="hero-foot">
+      <p class="pitch"><strong>Full-Stack Developer × AI Builder.</strong> I design it. I build it. I ship it. Power Platform Developer @ 365 Easy Ltd., working with Power Apps, Power Automate, SharePoint, Azure &amp; AI.</p>
+      <p class="cta">
+        <a class="button solid" href="#work">View my work</a>
+        <a class="button" href="#map">Explore the city ↓</a>
+        <a class="button" href="https://github.com/luc1ferxzx" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="button" href="https://www.linkedin.com/in/kyle-peralta-415036324/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </div>
+  </section>
 
-            videos.forEach(video => observer.observe(video));
+  <section id="map" class="map" aria-label="City map of my work">
+    <p class="map-head"><span>// 02 · The map</span><span>Pick a building to open it</span></p>
+    <div class="stage">
+      <svg id="city" aria-hidden="true"></svg>
+      <div id="pins"></div>
+    </div>
+  </section>
+  <noscript><p class="noscript">Turn on JavaScript to explore the city, or visit <a href="https://github.com/luc1ferxzx">my GitHub</a>.</p></noscript>
+</main>
 
-            const overlay = document.getElementById('mediaPreviewOverlay');
-            const previewWindow = document.getElementById('previewWindow');
-            const previewImage = document.getElementById('previewImage');
-            const previewVideo = document.getElementById('previewVideo');
-            const previewClose = document.getElementById('previewClose');
+<footer id="term" aria-label="Command line">
+  <form id="termForm" autocomplete="off">
+    <label for="termInput" class="prompt">kalix@portfolio:~$</label>
+    <input id="termInput" spellcheck="false" placeholder="type help, or press 1–6">
+  </form>
+  <output id="termOut" for="termInput" aria-live="polite"></output>
+  <span class="status">STATUS <b>200</b> · UPTIME <span id="uptime">00:00:00</span></span>
+</footer>
 
-            const fitMedia = (width, height) => {
-                const maxWidth = window.innerWidth * 0.9 - 32;
-                const maxHeight = window.innerHeight * 0.85 - 32;
-                let scale = Math.min(1, maxWidth / width, maxHeight / height);
-                if (scale <= 0) scale = 1;
-                previewWindow.style.width = `${Math.round(width * scale)}px`;
-                previewWindow.style.height = `${Math.round(height * scale)}px`;
-            };
+<div id="scrim" hidden></div>
+<aside id="panel" role="dialog" aria-labelledby="panelTitle" hidden>
+  <div class="panel-head">
+    <h2 id="panelTitle" tabindex="-1"></h2>
+    <button id="panelClose" type="button">Close</button>
+  </div>
+  <div id="tabs" role="tablist" aria-label="Work categories" hidden></div>
+  <div id="panelBody"></div>
+</aside>
 
-            const resetPreviewWindow = () => {
-                previewWindow.style.width = '';
-                previewWindow.style.height = '';
-            };
+<dialog id="preview" aria-label="Preview">
+  <button id="previewClose" type="button">Close</button>
+  <div id="previewBody"></div>
+</dialog>
 
-            const closeOverlay = () => {
-                overlay.classList.add('hidden');
-                previewImage.classList.add('hidden');
-                previewVideo.classList.add('hidden');
-                previewVideo.pause();
-                previewVideo.removeAttribute('src');
-                previewVideo.load();
-                resetPreviewWindow();
-            };
+<template id="tpl-about">
+<div class="profile"><img src="profile/kyle.webp" alt="Kyle Peralta"><p class="lead">I'm a Power Platform Developer at 365 Easy Ltd. and a 4th-year BSIT student at the University of Cebu, focused on building practical, scalable, and business-driven technology solutions.</p></div>
+<p>My work combines Microsoft Power Platform development, full-stack engineering, and system integration to turn business requirements into functional applications and automated workflows. I work with Power Apps (Canvas and Model-Driven), Power Automate, Power BI, SharePoint, and Dataverse, alongside backend development and API integrations in C#, JavaScript, TypeScript, PHP, and Python.</p>
+<p>Beyond development, I do UI/UX design in Figma, responsive interface design, and multimedia production with Adobe Creative Suite. I'm a DICT Hack4Gov 2025 National Finalist (Top 7), TOPCIT Level 3 Certified in Practical ICT Competency, and a Best in UI/UX awardee at the 12th UCLM ICT Congress.</p>
+<p>I care about security, maintainability, performance, and user experience, and I enjoy working across the whole development lifecycle. Always learning, building, and exploring better ways to solve real-world problems through technology.</p>
+<h3 class="sub">Capabilities &amp; Core Stack</h3>
+<div class="skills"><div><h4>CYBERSECURITY (HACK4GOV)</h4><ul><li>Web App Security</li><li>Digital Forensics / OSINT</li><li>Crypto & Reverse Eng.</li><li>Linux Kernel Systems</li></ul></div>
+<div><h4>POWER PLATFORM & CLOUD</h4><ul><li>Power Apps / Power Automate</li><li>Power BI / Dataverse</li><li>SharePoint</li><li>Azure / AI Foundry</li></ul></div>
+<div><h4>ENGINEERING & AI</h4><ul><li>C# / Python / PHP</li><li>JavaScript / TypeScript</li><li>Backend / APIs / E-commerce</li><li>AI Training & Integration</li></ul></div>
+<div><h4>INTERFACE & DESIGN</h4><ul><li>UI/UX Design / Wireframing</li><li>Figma Workspace</li><li>Graphic Design</li><li>Image Composition / Art</li></ul></div>
+<div><h4>MOTION & MEDIA</h4><ul><li>After Effects / Motion</li><li>Premiere Pro / Video Edit</li><li>Photoshop Digital Assets</li><li>Visual Storytelling</li></ul></div></div>
+</template>
+<template id="tpl-photo">
+<div class="gallery">
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 1"><img src="projects/photoediting1.png" alt="Photo Edit 1" loading="lazy"></button><figcaption><h3>Photo Edit 1</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 2"><img src="projects/photoediting2.png" alt="Photo Edit 2" loading="lazy"></button><figcaption><h3>Photo Edit 2</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 3"><img src="projects/photoediting3.png" alt="Photo Edit 3" loading="lazy"></button><figcaption><h3>Photo Edit 3</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 4"><img src="projects/photoediting4.png" alt="Photo Edit 4" loading="lazy"></button><figcaption><h3>Photo Edit 4</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 5"><img src="projects/photoediting5.png" alt="Photo Edit 5" loading="lazy"></button><figcaption><h3>Photo Edit 5</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 6"><img src="projects/photoediting6.png" alt="Photo Edit 6" loading="lazy"></button><figcaption><h3>Photo Edit 6</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 7"><img src="projects/photoediting7.png" alt="Photo Edit 7" loading="lazy"></button><figcaption><h3>Photo Edit 7</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 8"><img src="projects/photoediting8.png" alt="Photo Edit 8" loading="lazy"></button><figcaption><h3>Photo Edit 8</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Photo Edit 9"><img src="projects/photoediting9.png" alt="Photo Edit 9" loading="lazy"></button><figcaption><h3>Photo Edit 9</h3><p>Adobe Photoshop</p></figcaption></figure>
+</div>
+</template>
+<template id="tpl-logos">
+<div class="gallery">
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Logo 1"><img src="projects/logo2.png" alt="Logo 1" loading="lazy"></button><figcaption><h3>Logo 1</h3><p>Adobe Photoshop</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Logo 2"><img src="projects/logo1.png" alt="Logo 2" loading="lazy"></button><figcaption><h3>Logo 2</h3><p>Adobe Photoshop</p></figcaption></figure>
+</div>
+</template>
+<template id="tpl-threed">
+<div class="gallery">
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/3d1.mp4#t=0.1" type="video/mp4"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/3d1.mp4" download hidden>This video can't play here. Download it</a><figcaption><h3>3D Edit 1</h3><p>3D Motion</p></figcaption></figure>
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/3d2.mp4#t=0.1" type="video/mp4"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/3d2.mp4" download hidden>This video can't play here. Download it</a><figcaption><h3>3D Edit 2</h3><p>3D Motion</p></figcaption></figure>
+</div>
+</template>
+<template id="tpl-shirts">
+<div class="gallery">
+<figure class="card"><button class="media" type="button" aria-label="Enlarge T-Shirt Design 1"><img src="projects/tshirtdes1.png" alt="T-Shirt Design 1" loading="lazy"></button><figcaption><h3>T-Shirt Design 1</h3><p>Brand Apparel</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge T-Shirt Design 2"><img src="projects/tshirtdes2.png" alt="T-Shirt Design 2" loading="lazy"></button><figcaption><h3>T-Shirt Design 2</h3><p>Brand Apparel</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge T-Shirt Design 3"><img src="projects/tshirtdes3.png" alt="T-Shirt Design 3" loading="lazy"></button><figcaption><h3>T-Shirt Design 3</h3><p>Brand Apparel</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge T-Shirt Design 4"><img src="projects/tshirtdes4.png" alt="T-Shirt Design 4" loading="lazy"></button><figcaption><h3>T-Shirt Design 4</h3><p>Brand Apparel</p></figcaption></figure>
+</div>
+</template>
+<template id="tpl-video">
+<div class="gallery">
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/videoedit1.mp4#t=0.1" type="video/mp4"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/videoedit1.mp4" download hidden>This video can't play here. Download it</a><figcaption><h3>Video Edit 1</h3><p>Video Editing</p></figcaption></figure>
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/videoedit2.mp4#t=0.1" type="video/mp4"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/videoedit2.mp4" download hidden>This video can't play here. Download it</a><figcaption><h3>Video Edit 2</h3><p>Video Editing</p></figcaption></figure>
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/videoedit3.mp4#t=0.1" type="video/mp4"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/videoedit3.mp4" download hidden>This video can't play here. Download it</a><figcaption><h3>Video Edit 3</h3><p>Video Editing</p></figcaption></figure>
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/videoedit4.mp4#t=0.1" type="video/mp4"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/videoedit4.mp4" download hidden>This video can't play here. Download it</a><figcaption><h3>Video Edit 4</h3><p>Video Editing</p></figcaption></figure>
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/videoedit5.mp4#t=0.1" type="video/mp4"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/videoedit5.mp4" download hidden>This video can't play here. Download it</a><figcaption><h3>Video Edit 5</h3><p>Video Editing</p></figcaption></figure>
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/videoedit6.mov#t=0.1" type="video/quicktime"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/videoedit6.mov" download hidden>This video can't play here. Download it</a><figcaption><h3>Video Edit 6</h3><p>Video Editing</p></figcaption></figure>
+<figure class="card"><div class="media"><video controls muted playsinline preload="metadata"><source src="projects/videoedit7.mp4#t=0.1" type="video/mp4"></video></div><button class="enlarge" type="button">Enlarge</button><a class="fallback" href="projects/videoedit7.mp4" download hidden>This video can't play here. Download it</a><figcaption><h3>Video Edit 7</h3><p>Video Editing</p></figcaption></figure>
+</div>
+</template>
+<template id="tpl-experience">
+<article class="job"><p class="when">Oct 2026 – Present</p><h3>Power Platform Developer</h3><p class="where">365 Easy Ltd.</p><p>Assist in development, configuration, and custom solution deployment using Microsoft SharePoint and Power Platform (Power Apps, Power Automate, and Power BI).</p></article>
+<article class="job"><p class="when">Jun 2026 – Jul 2026</p><h3>Multimedia Specialist</h3><p class="where">Hasi Production • Cebu (On-site)</p><p>Designed digital graphics, layouts, branding materials, and visual content with Adobe Creative Suite, tailored to client requirements.</p></article>
+<article class="job"><p class="when">Aug 2024 – May 2025</p><h3>Graphic Designer</h3><p class="where">Freelance</p><p>Designed digital graphics, layouts, branding materials, and visual content with Adobe Creative Suite, tailored to client requirements.</p></article>
+<article class="job"><p class="when">Jan 2024 – Aug 2024</p><h3>Computer Technician</h3><p class="where">Freelance</p><p>Diagnosed and repaired desktop and laptop hardware and software issues, and installed, configured, and troubleshot operating systems and applications.</p></article>
+</template>
+<template id="tpl-certs">
+<p class="lead">Credentials that back my projects.</p>
+<p>A curated list of recent certifications, awards, and recognitions that support the quality of my design, security, and development work.</p>
+<div class="gallery"><figure class="card"><button class="media" type="button" aria-label="Enlarge Hack4Gov 2025"><img src="certs%20and%20achievements/Hack4Gov%202025.jpg" alt="Hack4Gov 2025 certificate" loading="lazy"></button><figcaption><p class="kind">Certification</p><h3>Hack4Gov 2025</h3><p>Cybersecurity credential showing participation in the national Hack4Gov competition.</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Hackathon 12th ICT CONGRESS"><img src="certs%20and%20achievements/Hackathon%20UCLM.jpg" alt="Hackathon UCLM achievement" loading="lazy"></button><figcaption><p class="kind">Achievement</p><h3>Hackathon 12th ICT CONGRESS</h3><p>Awarded for delivering an innovative hackathon solution under tight timelines.</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Sinulog PropTech Hackathon"><img src="certs%20and%20achievements/Sinulog%20PropTech%20Hackathon.jpg" alt="Sinulog PropTech Hackathon achievement" loading="lazy"></button><figcaption><p class="kind">Achievement</p><h3>Sinulog PropTech Hackathon</h3><p>Recognized for a strong design and technical concept at the PropTech event.</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge 7th Placer"><img src="certs%20and%20achievements/7th%20placer.jpg" alt="7th placer award" loading="lazy"></button><figcaption><p class="kind">Achievement</p><h3>7th Placer</h3><p>Placed 7th in a competitive Hack4Gov or technical challenge event.</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Team Finalist"><img src="certs%20and%20achievements/Team%20Finalist.jpg" alt="Team Finalist award" loading="lazy"></button><figcaption><p class="kind">Achievement</p><h3>Team Finalist</h3><p>Recognized as a finalist with the team in proptech sinulog hackathon.</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge UCLM Hackathon 2nd Placer"><img src="certs%20and%20achievements/UCLM%20Hackathon%202nd%20Placer.jpg" alt="UCLM Hackathon 2nd Placer award" loading="lazy"></button><figcaption><p class="kind">Achievement</p><h3>UCLM Hackathon 2nd Placer</h3><p>Achieved 2nd place at the UCLM Hackathon competition with an innovative solution.</p></figcaption></figure>
+<figure class="card"><button class="media" type="button" aria-label="Enlarge Best in UI/UX"><img src="certs%20and%20achievements/UCLM%20Hackathon%20Best%20in%20UI%20n%20Ux.jpg" alt="UCLM Hackathon Best in UI/UX award" loading="lazy"></button><figcaption><p class="kind">Achievement</p><h3>Best in UI/UX</h3><p>Recognized for exceptional user interface and experience design at UCLM Hackathon.</p></figcaption></figure></div>
+</template>
+<template id="tpl-code">
+<p class="lead">Visit my GitHub profile</p>
+<p>Discover the website builds and frontend projects behind my portfolio. Browse responsive sites, web experiments, and code repositories on GitHub.</p>
+<p><a class="button" href="https://github.com/luc1ferxzx" target="_blank" rel="noopener noreferrer">View GitHub Profile</a></p>
+<div class="skills"><div><h4>Website Repos</h4><ul><li>HTML, CSS, JavaScript, Tailwind, and portfolio sites.</li></ul></div><div><h4>Live Demos</h4><ul><li>Responsive web projects, interactive UI, and landing pages.</li></ul></div><div><h4>Open Source</h4><ul><li>Code samples, website utilities, and frontend experiments.</li></ul></div></div>
+</template>
+<template id="tpl-contact">
+<p class="lead">Let's talk.</p>
+<ul class="contact">
+<li><a class="button" href="mailto:kyleperaltahax@gmail.com">Email: kyleperaltahax@gmail.com</a></li>
+<li><a class="button" href="https://github.com/luc1ferxzx" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+<li><a class="button" href="https://www.linkedin.com/in/kyle-peralta-415036324/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+</ul>
+</template>
 
-            previewClose.addEventListener('click', closeOverlay);
-            overlay.addEventListener('click', (event) => {
-                if (event.target === overlay) {
-                    closeOverlay();
-                }
-            });
-
-            window.addEventListener('keydown', (event) => {
-                if (event.key === 'Escape' && !overlay.classList.contains('hidden')) {
-                    closeOverlay();
-                }
-            });
-
-            window.addEventListener('resize', () => {
-                if (!overlay.classList.contains('hidden')) {
-                    if (!previewImage.classList.contains('hidden') && previewImage.naturalWidth && previewImage.naturalHeight) {
-                        fitMedia(previewImage.naturalWidth, previewImage.naturalHeight);
-                    } else if (!previewVideo.classList.contains('hidden') && previewVideo.videoWidth && previewVideo.videoHeight) {
-                        fitMedia(previewVideo.videoWidth, previewVideo.videoHeight);
-                    }
-                }
-            });
-
-            document.querySelectorAll('[data-toggle-target]').forEach(button => {
-                const target = document.getElementById(`${button.dataset.toggleTarget}More`);
-                if (!target) return;
-                button.addEventListener('click', () => {
-                    const hidden = target.classList.toggle('hidden');
-                    button.textContent = hidden ? 'See more' : 'Show less';
-                    if (!hidden) {
-                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }
-                });
-            });
-
-            document.querySelectorAll('#projects .project-card').forEach(card => {
-                card.addEventListener('click', () => {
-                    const img = card.querySelector('img');
-                    const video = card.querySelector('video');
-
-                    if (img) {
-                        previewImage.src = img.src;
-                        previewImage.alt = img.alt || 'Project preview';
-                        previewImage.classList.remove('hidden');
-                        previewVideo.classList.add('hidden');
-                        if (img.naturalWidth && img.naturalHeight) {
-                            fitMedia(img.naturalWidth, img.naturalHeight);
-                        } else {
-                            resetPreviewWindow();
-                        }
-                    } else if (video) {
-                        const source = video.querySelector('source');
-                        if (source) {
-                            previewVideo.src = source.src;
-                            previewVideo.classList.remove('hidden');
-                            previewImage.classList.add('hidden');
-                            previewVideo.addEventListener('loadedmetadata', function onMeta() {
-                                previewVideo.removeEventListener('loadedmetadata', onMeta);
-                                fitMedia(previewVideo.videoWidth || 16, previewVideo.videoHeight || 9);
-                                previewVideo.play().catch(() => {});
-                            });
-                        }
-                    }
-
-                    overlay.classList.remove('hidden');
-                });
-            });
-        });
-    </script>
+<script src="city.js"></script>
+<script src="app.js"></script>
+<script src="hero.js"></script>
 </body>
 </html>
